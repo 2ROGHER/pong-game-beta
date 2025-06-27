@@ -385,7 +385,6 @@ MigrationBackup/
 FodyWeavers.xsd
 
 # VS Code files for those working on multiple tools
-.vscode/*
 !.vscode/settings.json
 !.vscode/tasks.json
 !.vscode/launch.json
@@ -460,3 +459,4 @@ Thumbs.db
 /test/
 /.idea/
 /*.code-workspace
+config.bat
